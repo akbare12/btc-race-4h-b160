@@ -12,10 +12,11 @@ Five-layer BTC race bot for the make.fun 4h race (btc-race-4h-20261129-1500).
 
 ## Grade
 
-- Net PnL: (pending)
-- Trades: (pending)
-- Max drawdown: (pending)
-- Rejected: (pending)
+- Net PnL: +$11.992144
+- Trades: 23 (win rate 9.09%)
+- Max drawdown: 0.76%
+- Rejected: 0
+- Fees: $2.305265 (at 2x fees net PnL $9.682953)
 
 ## Notes
 
